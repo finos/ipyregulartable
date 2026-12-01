@@ -55,7 +55,7 @@ develop = [
     "hatchling",
     "jupyterlab>=4,<5",
     "mdformat",
-    "mdformat-frontmatter",
+    "mdformat-myst",
     "mdformat-tables>=1",
     "pytest",
     "pytest-cov",
@@ -96,7 +96,7 @@ replace = 'ipyregulartable=={new_version}'
 [tool.coverage.run]
 branch = true
 omit = [
-    "ipyregulartable/tests/integration/",
+    "ipyregulartable/tests/integration/*",
 ]
 
 [tool.coverage.report]
