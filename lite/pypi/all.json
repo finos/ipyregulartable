@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "f44d83fb3d51d764d9840ed6e22f1748",
-            "sha256": "e00c81444f626e514fb919323486d17048604dfce678b75de5044124affe798f"
+            "md5": "1263a9c2c3831b4ce710b55f2ef1adf0",
+            "sha256": "4ebdb334088d48efe3cc5614710aca18e040364529be5f3b5a5c1cbd4ff62714"
           },
           "downloads": -1,
           "filename": "ipyregulartable-0.3.7-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "f44d83fb3d51d764d9840ed6e22f1748",
+          "md5_digest": "1263a9c2c3831b4ce710b55f2ef1adf0",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.11",
-          "size": 17238,
-          "upload_time": "2026-12-01T03:12:55.612836Z",
-          "upload_time_iso_8601": "2026-12-01T03:12:55.612836Z",
+          "size": 17236,
+          "upload_time": "2026-12-01T03:22:24.259883Z",
+          "upload_time_iso_8601": "2026-12-01T03:22:24.259883Z",
           "url": "./ipyregulartable-0.3.7-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
@@ -42,8 +42,8 @@
           "python_version": "py3",
           "requires_python": ">=3.10",
           "size": 2115391,
-          "upload_time": "2026-12-01T03:12:56.184877Z",
-          "upload_time_iso_8601": "2026-12-01T03:12:56.184877Z",
+          "upload_time": "2026-12-01T03:22:25.342366Z",
+          "upload_time_iso_8601": "2026-12-01T03:22:25.342366Z",
           "url": "./spaday-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
@@ -68,8 +68,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 86411,
-          "upload_time": "2026-12-01T03:12:56.185925Z",
-          "upload_time_iso_8601": "2026-12-01T03:12:56.185925Z",
+          "upload_time": "2026-12-01T03:22:25.343303Z",
+          "upload_time_iso_8601": "2026-12-01T03:22:25.343303Z",
           "url": "./spaday_regular_table-0.3.0-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
