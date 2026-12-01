@@ -16,8 +16,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 17238,
-          "upload_time": "2026-12-01T03:03:53.008371Z",
-          "upload_time_iso_8601": "2026-12-01T03:03:53.008371Z",
+          "upload_time": "2026-12-01T03:10:08.929459Z",
+          "upload_time_iso_8601": "2026-12-01T03:10:08.929459Z",
           "url": "./ipyregulartable-0.3.7-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
@@ -42,8 +42,8 @@
           "python_version": "py3",
           "requires_python": ">=3.10",
           "size": 2115391,
-          "upload_time": "2026-12-01T03:03:54.885621Z",
-          "upload_time_iso_8601": "2026-12-01T03:03:54.885621Z",
+          "upload_time": "2026-12-01T03:10:11.049902Z",
+          "upload_time_iso_8601": "2026-12-01T03:10:11.049902Z",
           "url": "./spaday-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
@@ -68,8 +68,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 86411,
-          "upload_time": "2026-12-01T03:03:54.886663Z",
-          "upload_time_iso_8601": "2026-12-01T03:03:54.886663Z",
+          "upload_time": "2026-12-01T03:10:11.050757Z",
+          "upload_time_iso_8601": "2026-12-01T03:10:11.050757Z",
           "url": "./spaday_regular_table-0.3.0-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
