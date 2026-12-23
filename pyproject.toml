@@ -42,9 +42,9 @@ dependencies = [
 
 [project.optional-dependencies]
 lite = [
-    "jupyterlite-core[contents]==0.8.7",
-    "jupyterlite-pyodide-kernel==0.8.7",
-    "jupyterlab-widgets==3.0.15",
+    "jupyterlite-core[contents]==0.9.0",
+    "jupyterlite-pyodide-kernel==0.9.0",
+    "jupyterlab-widgets==3.0.17",
     "pip",
 ]
 
