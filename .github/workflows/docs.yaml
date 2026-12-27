@@ -18,7 +18,13 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-24.04
-    if: github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch'
+    if: >-
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository) ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
     steps:
       - name: Download JupyterLite site
         if: github.event_name == 'workflow_run'
@@ -36,7 +42,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
-          run_id=$(gh run list --workflow build.yaml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          run_id=$(gh run list --workflow build.yaml --branch main --event push --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          test -n "$run_id"
           gh run download "$run_id" --name jupyterlite-site --dir site/lite
 
       - name: Publish examples
