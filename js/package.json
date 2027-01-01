@@ -8,7 +8,7 @@
     "fix": "oxlint --fix . && oxfmt --write '*.js' 'tests/*.js' '*.json'"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.99.0"
   }
